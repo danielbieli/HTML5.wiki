@@ -334,7 +334,7 @@ Wenn Sie verhindern möchten, dass manche Nutzer auf eine URL-Version und andere
 
 ## Inhalte optimieren
 
-Ihre Website interessant und nützlich gestalten
+### Ihre Website interessant und nützlich gestalten
 
 Wenn Sie überzeugende und nützliche Inhalte erstellen, hat dies wahrscheinlich einen größeren Einfluss auf Ihre Website als alle anderen hier erörterten Faktoren. Nutzer erkennen gute Inhalte, wenn sie sie sehen, und möchten dann wahrscheinlich auch andere Nutzer darauf verweisen. Mögliche Kanäle sind hier Blogposts, soziale Medien, E-Mails, Foren oder andere Wege.
 
@@ -409,7 +409,7 @@ Mit einem geeigneten Ankertext ist der Inhalt der verlinkten Seiten für Nutzer 
 
 ### Prägnanten Text schreiben
 
-Streben Sie kurze, aber beschreibende Texte an – normalerweise genügen einige Wörter oder ein kurzer Ausdruck.
+* Streben Sie kurze, aber beschreibende Texte an – normalerweise genügen einige Wörter oder ein kurzer Ausdruck.
 
 **Zu vermeiden:**
 
@@ -440,7 +440,9 @@ Sie können den Ruf Ihrer Website teilweise auf eine andere Website übertragen,
 
 Ein weiteres Beispiel für einen Fall, in dem das Attribut "nofollow" praktisch sein kann, sind Widget-Links. Wenn Sie Ihre Website mit einem Widget eines Drittanbieters erweitern und damit die Interaktion fördern, sollten Sie prüfen, ob es Links enthält, die Sie nicht zusammen mit dem Widget auf Ihrer Website platzieren möchten. Bei einigen Widgets werden Ihrer Website eventuell Links hinzugefügt, die nicht Ihren redaktionellen Empfehlungen entsprechen und Ankertext enthalten, den Sie als Webmaster möglicherweise nicht kontrollieren können. Wenn Sie solche unerwünschten Links nicht aus dem Widget entfernen können, haben Sie immer die Möglichkeit, sie mit dem "nofollow"-Attribut zu deaktivieren. Falls Sie ein Widget für die von Ihnen bereitgestellten Funktionen oder Inhalte erstellen, achten Sie darauf, dass Sie für Links im Standard-Code-Snippet das "nofollow"-Attribut einschließen.
 
-Für den Fall, dass alle Links auf einer Seite mit "nofollow" ignoriert werden sollen, können Sie im Tag <head> für die Seite das Tag <meta name="robots" content="nofollow"> hinzufügen. Weitere Details zum Robots-Meta-Tag finden Sie im Webmaster-Blog.39
+Für den Fall, dass alle Links auf einer Seite mit "nofollow" ignoriert werden sollen, können Sie im Tag <head> für die Seite das Tag <meta name="robots" content="nofollow"> hinzufügen. 
+
+`Weitere Details zum Robots-Meta-Tag finden Sie im Webmaster-Blog.39`
 
 ### Mit "nofollow" gegen Kommentar-Spam vorgehen
 
@@ -507,11 +509,17 @@ Die Welt ist heute mobil. Die Google-Suche wird vor allem auf Mobilgeräten verw
 
 ### Unterschiede zwischen Geräten
 
-**Smartphone: **In diesem Dokument bezieht sich der Begriff "Mobilgerät" auf Smartphones wie Android-Geräte, iPhones oder Windows Phones. Mobile Browser sind ähnlich wie Desktopbrowser: Sie können einen großen Teil der HTML5-Spezifikation darstellen, mit dem Unterschied, dass sie auf kleine Bildschirmgrößen ausgelegt sind und Inhalte praktisch immer im Hochformat angezeigt werden.
+**Smartphone:**
 
-**Tablet: **Wir betrachten Tablets als eigene Geräteklasse, weshalb wir Tablets in der Regel ausschließen, wenn wir von Mobilgeräten sprechen. Tablets haben meist größere Bildschirme. Daher erwarten die Nutzer, dass eine Website so aussieht wie in einem Desktopbrowser und nicht wie in einem Smartphonebrowser, sofern keine für Tablets optimierten Inhalte angeboten werden.
+In diesem Dokument bezieht sich der Begriff "Mobilgerät" auf Smartphones wie Android-Geräte, iPhones oder Windows Phones. Mobile Browser sind ähnlich wie Desktopbrowser: Sie können einen großen Teil der HTML5-Spezifikation darstellen, mit dem Unterschied, dass sie auf kleine Bildschirmgrößen ausgelegt sind und Inhalte praktisch immer im Hochformat angezeigt werden.
 
-**Multimediatelefon: **Dies sind Telefone mit Browsern, die Seiten, deren Code XHTML-Standards entspricht, rendern können und HTML5-Markup sowie JavaScript/ECMAScript unterstützen, möglicherweise jedoch nicht alle Erweiterungs-APIs des HTML5-Standards. In der Regel gilt dies für die Browser der meisten 3G-fähigen Mobiltelefone, die keine Smartphones sind.
+**Tablet:**
+
+Wir betrachten Tablets als eigene Geräteklasse, weshalb wir Tablets in der Regel ausschließen, wenn wir von Mobilgeräten sprechen. Tablets haben meist größere Bildschirme. Daher erwarten die Nutzer, dass eine Website so aussieht wie in einem Desktopbrowser und nicht wie in einem Smartphonebrowser, sofern keine für Tablets optimierten Inhalte angeboten werden.
+
+**Multimediatelefon:**
+
+Dies sind Telefone mit Browsern, die Seiten, deren Code XHTML-Standards entspricht, rendern können und HTML5-Markup sowie JavaScript/ECMAScript unterstützen, möglicherweise jedoch nicht alle Erweiterungs-APIs des HTML5-Standards. In der Regel gilt dies für die Browser der meisten 3G-fähigen Mobiltelefone, die keine Smartphones sind.
 Feature-Phones: Auf diesen Telefonen fehlt den Browsern die Funktionalität zum Rendern von normalen Desktopwebseiten, die unter Verwendung von standardmäßigem HTML codiert wurden. Dazu gehören Browser, die nur cHTML (iMode), WML, XHTML-MP usw. rendern können.
 
 Unsere Empfehlungen sind zwar auf Smartphones ausgerichtet, wir raten jedoch Inhabern von Websites für Multimediatelefone und Feature-Phones ebenfalls dazu, diese Ratschläge nach eigenem Ermessen zu befolgen.
