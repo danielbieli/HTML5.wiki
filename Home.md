@@ -40,7 +40,8 @@ Hier erfahren Sie mehr zu weiteren Möglichkeiten, um das Erscheinen bestimmter 
 
 Crawling Ihrer internen Suchergebnisseiten durch Google, denn Nutzer mögen es nicht, wenn sie auf ein Suchmaschinenergebnis klicken, um dann nur auf eine andere Suchergebnisseite auf Ihrer Website zu gelangen
 Zulassen von URLs, die aufgrund von zu crawlenden Proxy-Diensten erstellt werden
-Sicherere Methoden für vertrauliche Informationen verwenden
+
+### Sicherere Methoden für vertrauliche Informationen verwenden
 
 Die Datei `robots.txt` ist weder eine geeignete noch eine effektive Möglichkeit zum Blockieren von vertraulichem Material. Sie gibt Crawlern, die auf ein bestimmtes Verhalten programmiert sind, nur an, dass die Seiten nicht für sie bestimmt sind. Ihr Server wird aber nicht daran gehindert, diese Seiten an einen Browser zu senden, der sie anfordert. Ein Grund dafür ist, dass Suchmaschinen weiterhin auf die von Ihnen blockierten URLs verweisen können, falls im Internet Links zu diesen URLs vorhanden sind, beispielsweise in Verweisprotokollen. In diesem Fall wird dann nur die URL ohne Titel oder Snippet angezeigt. Außerdem können die Anweisungen in der `robots.txt`-Datei von nicht konformen oder kriminellen Suchmaschinen missachtet werden, bei denen der Robots Exclusion Standard nicht anerkannt wird. Schließlich könnten neugierige Nutzer auch die Verzeichnisse oder Unterverzeichnisse in Ihrer `robots.txt`-Datei durchsehen und die URL der Inhalte erraten, die nicht angezeigt werden sollen.
 
@@ -48,16 +49,18 @@ Verwenden Sie in diesen Fällen das Tag `robots.txt`, wenn die Seite nicht auf G
 
 ## Google (und Nutzern) Ihre Inhalte verständlich machen
 
-### Zulassen, dass Google die Seite wie ein Nutzer sehen kann
+Zulassen, dass Google die Seite wie ein Nutzer sehen kann
 
 Wenn Googlebot eine Seite crawlt, sollte er die Seite genauso sehen wie ein durchschnittlicher Nutzer15. Ermöglichen Sie dem Googlebot zum optimalen Rendern und Indexieren jederzeit den Zugriff auf die von Ihrer Website verwendeten JavaScript-, CSS- und Bilddateien. Wenn die robots.txt-Datei Ihrer Website das Crawlen dieser Assets verhindert, werden dadurch unsere Algorithmen beim Rendern und Indexieren Ihrer Inhalte unmittelbar beeinträchtigt. Dies kann suboptimale Rankings zur Folge haben.
 
 **Empfohlene Maßnahmen:**
 
-Achten Sie darauf, dass der Googlebot Ihre JavaScript-, CSS- und Bilddateien crawlen kann. Verwenden Sie dazu das Tool Abruf wie durch Google16. Sie können Ihre Inhalte damit genau so sehen, wie der Googlebot sie sieht und rendert. Außerdem hilft es Ihnen dabei, einige Probleme mit der Indexierung auf Ihrer Website zu ermitteln und zu beheben.
-Prüfen und testen Sie die robots.txt-Datei17 mithilfe der Google Search Console.
-Eindeutige und korrekte Seitentitel erstellen
-Mit einem <title>-Tag wird Nutzern und Suchmaschinen das Thema einer bestimmten Seite angegeben. Das <title>-Tag sollte innerhalb des <head>-Elements des HTML-Dokuments platziert werden. Sie sollten für jede Seite Ihrer Website einen eindeutigen Titel erstellen.
+**1. Achten Sie darauf, dass der Googlebot Ihre JavaScript-, CSS- und Bilddateien crawlen kann. **
+Verwenden Sie dazu das Tool Abruf wie durch Google16. Sie können Ihre Inhalte damit genau so sehen, wie der Googlebot sie sieht und rendert. Außerdem hilft es Ihnen dabei, einige Probleme mit der Indexierung auf Ihrer Website zu ermitteln und zu beheben.
+**2. Prüfen und testen Sie die robots.txt-Datei17 mithilfe der Google Search Console.**
+**3. Eindeutige und korrekte Seitentitel erstellen**
+**4. Mit einem <title>-Tag wird Nutzern und Suchmaschinen das Thema einer bestimmten Seite angegeben. **
+Das <title>-Tag sollte innerhalb des <head>-Elements des HTML-Dokuments platziert werden. Sie sollten für jede Seite Ihrer Website einen eindeutigen Titel erstellen.
 
 ## HTML-Snippet mit dem <title>-Tag
 
@@ -75,14 +78,16 @@ Im Titel der Startseite können Sie den Namen Ihrer Website bzw. Ihres Unternehm
 
 * Auswahl eines Titels, der keinen Bezug zum Seiteninhalt hat
 * Verwenden von Standardtiteln oder unspezifischen Titeln wie "Unbenannt" oder "Neue Seite 1"
-* Für jede Seite einen eindeutigen Titel erstellen
+
+### Für jede Seite einen eindeutigen Titel erstellen
 
 Im Idealfall sollte jede Seite auf Ihrer Website einen eindeutigen Titel haben, anhand dessen Google feststellen kann, wie sich diese von den anderen Seiten auf Ihrer Website unterscheidet. Falls Ihre Website separate mobile Seiten umfasst, sollten Sie auch für die mobilen Versionen aussagekräftige Titel verwenden.
 
 **Zu vermeiden:**
 
 * Verwenden desselben Titels für alle Seiten Ihrer Website oder für eine große Gruppe von Seiten
-* Kurze, aber aussagekräftige Titel verwenden
+
+### Kurze, aber aussagekräftige Titel verwenden
 
 Titel können sowohl kurz als auch informativ sein. Wenn der Titel zu lang ist oder aus anderen Gründen als weniger relevant eingestuft wird, zeigt Google eventuell nur einen Teil davon oder einen automatisch generierten Titel im Suchergebnis an. Je nach Suchanfrage des Nutzers oder dem für die Suche verwendeten Gerät zeigt Google möglicherweise auch verschiedene Titel an.
 
@@ -111,10 +116,10 @@ Verfassen Sie eine Beschreibung, die Nutzer informieren und interessieren würde
 
 **Zu vermeiden:**
 
-Verfassen eines "description"-Meta-Tags, das keinen Bezug zu den Inhalten auf der Seite hat
-Verwenden von allgemeinen Beschreibungen wie "Dies ist eine Webseite" oder "Seite zu Baseballkarten"
-Beschreibungen, die ausschließlich aus Keywords bestehen
-Kopieren des gesamten Dokumentinhalts in das "description"-Meta-Tag
+* Verfassen eines "description"-Meta-Tags, das keinen Bezug zu den Inhalten auf der Seite hat
+* Verwenden von allgemeinen Beschreibungen wie "Dies ist eine Webseite" oder "Seite zu Baseballkarten"
+* Beschreibungen, die ausschließlich aus Keywords bestehen
+* Kopieren des gesamten Dokumentinhalts in das "description"-Meta-Tag
 
 ### Für jede Seite eindeutige Beschreibungen verwenden
 
@@ -123,8 +128,11 @@ Wenn Sie für jede Seite ein anderes "description"-Meta-Tag festlegen, hilft die
 **Zu vermeiden:**
 
 * Verwenden desselben "description"-Meta-Tags für alle Seiten Ihrer Website oder für eine große Gruppe von Seiten
-* Überschrifts-Tags verwenden, um wichtigen Text hervorzuheben
-* Der in Überschrifts-Tags eingeschlossene Text wird in der Regel größer formatiert als normaler Text auf der Seite. Dies signalisiert den Nutzern, dass dieser Text wichtig ist, und kann ihnen erste Informationen über die Art der Inhalte vermitteln, die sich unter dem Überschriftstext befinden. Durch mehrere abgestufte Überschriftsgrößen können Sie eine hierarchische Struktur für Ihre Inhalte schaffen, auf deren Grundlage sich Nutzer leichter in Ihrem Dokument zurechtfinden.
+## Überschrifts-Tags verwenden, um wichtigen Text hervorzuheben
+
+Der in Überschrifts-Tags eingeschlossene Text wird in der Regel größer formatiert als normaler Text auf der Seite. 
+
+Dies signalisiert den Nutzern, dass dieser Text wichtig ist, und kann ihnen erste Informationen über die Art der Inhalte vermitteln, die sich unter dem Überschriftstext befinden. Durch mehrere abgestufte Überschriftsgrößen können Sie eine hierarchische Struktur für Ihre Inhalte schaffen, auf deren Grundlage sich Nutzer leichter in Ihrem Dokument zurechtfinden.
 
 **Best Practices**
 
@@ -137,7 +145,8 @@ Machen Sie sich ähnlich wie beim Schreiben einer Gliederung für ein umfangreic
 * Platzieren von Text in Überschrifts-Tags, der bei der Definition der Seitenstruktur nicht hilfreich ist
 * Verwenden von Überschrifts-Tags an Stellen, an denen andere Tags wie <em> und <strong> geeigneter sein könnten
 * Unregelmäßiger Wechsel zwischen verschiedenen Überschrifts-Tag-Größen
-* Nicht zu viele Überschriften auf einer Seite verwenden
+
+### Nicht zu viele Überschriften auf einer Seite verwenden
 
 Nutzen Sie Überschrifts-Tags dort, wo es sinnvoll ist. Eine zu große Anzahl von Überschrifts-Tags auf einer Seite kann es Nutzern erschweren, sich einen Überblick über den Inhalt zu verschaffen und zu erkennen, wo ein Thema endet und ein anderes beginnt.
 
@@ -174,7 +183,7 @@ Wir empfehlen Ihnen, zur Beschreibung der Inhalte strukturierte Daten mit dem Ma
 
 **Best Practices**
 
-### Markup mit dem Test-Tool für strukturierte Daten prüfen
+* Markup mit dem Test-Tool für strukturierte Daten prüfen
 
 Nachdem Sie Ihre Inhalte mit Markup versehen haben, können Sie mithilfe des Google-Test-Tools für strukturierte Daten26 verifizieren, dass die Implementierung keine Fehler enthält. Sie können entweder die URL eingeben, unter der sich der Inhalt befindet, oder den HTML-Code kopieren, der das Markup enthält.
 
@@ -264,11 +273,11 @@ Wenn Sie den Großteil der Navigation von Seite zu Seite auf Ihrer Website über
 
 * Einrichten einer ausschließlich auf Bildern oder Animationen basierenden Navigation
 * Obligatorische skript- oder Plug-in-basierte Ereignisbehandlung für die Navigation30
-* Navigationsseite für Nutzer und Sitemap für Suchmaschinen erstellen
 
-## Stellen Sie Nutzern eine einfache Navigationsseite für Ihre gesamte Website bereit – oder für die wichtigsten Seiten, falls Sie Hunderte oder Tausende davon haben. 
+### Navigationsseite für Nutzer und Sitemap für Suchmaschinen erstellen
 
-Erstellen Sie eine XML-Sitemap-Datei, um sicherzugehen, dass Suchmaschinen die neuen und aktualisierten Seiten auf Ihrer Website erkennen und alle relevanten URLs zusammen mit den Daten der letzten Änderung der Hauptinhalte auflisten.
+* Stellen Sie Nutzern eine einfache Navigationsseite für Ihre gesamte Website bereit – oder für die wichtigsten Seiten, falls Sie Hunderte oder Tausende davon haben. 
+* Erstellen Sie eine XML-Sitemap-Datei, um sicherzugehen, dass Suchmaschinen die neuen und aktualisierten Seiten auf Ihrer Website erkennen und alle relevanten URLs zusammen mit den Daten der letzten Änderung der Hauptinhalte auflisten.
 
 **Zu vermeiden:**
 
@@ -277,7 +286,9 @@ Erstellen Sie eine XML-Sitemap-Datei, um sicherzugehen, dass Suchmaschinen die n
 
 ## Nützliche 404-Seiten anzeigen
 
-Gelegentlich gelangen Nutzer – entweder wegen eines fehlerhaften Links oder durch Eingabe einer falschen URL – auf eine Seite, die auf Ihrer Website nicht existiert. Mit einer benutzerdefinierten 404-Seite31, durch die Nutzer unkompliziert auf eine funktionierende Seite Ihrer Website weitergeleitet werden, können Sie die Nutzererfahrung erheblich verbessern. Die 404-Seite sollte am besten einen Link enthalten, der auf die Stammseite zurückführt. Sie könnte auch Links zu beliebten oder ähnlichen Inhalten auf Ihrer Website enthalten. Mithilfe der Google Search Console können Sie Quellen von URLs finden, die "Nicht gefunden"-Fehler verursachen32.
+Gelegentlich gelangen Nutzer – entweder wegen eines fehlerhaften Links oder durch Eingabe einer falschen URL – auf eine Seite, die auf Ihrer Website nicht existiert. Mit einer benutzerdefinierten 404-Seite31, durch die Nutzer unkompliziert auf eine funktionierende Seite Ihrer Website weitergeleitet werden, können Sie die Nutzererfahrung erheblich verbessern. Die 404-Seite sollte am besten einen Link enthalten, der auf die Stammseite zurückführt. Sie könnte auch Links zu beliebten oder ähnlichen Inhalten auf Ihrer Website enthalten. 
+
+Mithilfe der Google Search Console können Sie Quellen von URLs finden, die "Nicht gefunden"-Fehler verursachen32.
 
 **Zu vermeiden:**
 
@@ -285,8 +296,10 @@ Gelegentlich gelangen Nutzer – entweder wegen eines fehlerhaften Links oder du
 * Blockieren von 404-Seiten für das Crawling über die robots.txt-Datei
 * Zurückgeben einer unspezifischen Nachricht wie "Nicht gefunden" oder "404" bzw. überhaupt keiner 404-Seite
 * Verwenden eines nicht mit dem Rest Ihrer Website übereinstimmenden Designs für die 404-Seiten
-* Einfache URLs vermitteln Informationen zu Inhalten
-* Wenn Sie beschreibende Kategorien und Dateinamen für die Dokumente auf Ihrer Website erstellen, können Sie nicht nur die Website besser organisieren, sondern auch einfachere, nutzerfreundlichere URLs für diejenigen erstellen, die auf Ihre Inhalte verlinken möchten. Sehr lange und kryptische URLs, die nur wenige erkennbare Wörter enthalten, können abschreckend auf Besucher wirken.
+
+### Einfache URLs vermitteln Informationen zu Inhalten
+
+Wenn Sie beschreibende Kategorien und Dateinamen für die Dokumente auf Ihrer Website erstellen, können Sie nicht nur die Website besser organisieren, sondern auch einfachere, nutzerfreundlichere URLs für diejenigen erstellen, die auf Ihre Inhalte verlinken möchten. Sehr lange und kryptische URLs, die nur wenige erkennbare Wörter enthalten, können abschreckend auf Besucher wirken.
 
 ## URL für Seite mit nicht hilfreichem numerischen Seitennamen.
 
@@ -311,7 +324,7 @@ Google crawlt problemlos alle Arten von URL-Strukturen, auch wenn diese ziemlich
 * Allgemeine Seitennamen wie "seite1.html"
 * Übermäßiger Gebrauch von Keywords wie "baseball-karten-baseball-karten-baseballkarten.htm"
 
-## Einfache Verzeichnisstruktur erstellen
+### Einfache Verzeichnisstruktur erstellen
 
 Verwenden Sie eine Verzeichnisstruktur, in der Ihre Inhalte gut organisiert sind und die Besuchern die Orientierung auf Ihrer Website erleichtert. Versuchen Sie außerdem, in der Verzeichnisstruktur den Inhaltstyp anzugeben, der unter der jeweiligen URL zu finden ist.
 
@@ -356,7 +369,7 @@ Denken Sie z. B. über die Erstellung eines neuen, nützlichen Dienstes nach, de
 * Peinliche oder schlecht geschriebene Inhalte
 * Einbetten von Text in Bilder und Videos für Textinhalte: Die Nutzer möchten den Text vielleicht kopieren und einfügen und Suchmaschinen können ihn nicht lesen.
 
-## Themen klar organisieren
+### Themen klar organisieren
 
 Es ist immer vorteilhaft, die Inhalte zu organisieren, damit die Besucher genau wissen, wo ein Thema beginnt und ein anderes endet. Wenn Sie Ihre Inhalte in logische Abschnitte oder Bereiche unterteilen, können Nutzer den gewünschten Inhalt schneller finden.
 
@@ -428,9 +441,7 @@ In der Regel können Sie sich Verknüpfungen als Verweise auf externe Websites v
 * Verwenden von Ankertext mit übermäßig vielen Keywords oder zu langem Ankertext nur für Suchmaschinen
 * Erstellen unnötiger Links, die dem Nutzer nicht bei der Navigation auf der Website helfen
 
-## Links zu anderen Websites mit Bedacht erstellen.
-
-## Attribut "nofollow" 
+### Links zu anderen Websites mit Bedacht erstellen. Attribut "nofollow" 
 
 Sie können den Ruf Ihrer Website teilweise auf eine andere Website übertragen, wenn Ihre Website mit dieser verlinkt ist. Manchmal können Nutzer davon profitieren, indem sie in Ihren Kommentarbereichen oder Foren Links zu ihrer eigenen Website hinzufügen. Es könnte auch sein, dass Sie eine Website negativ erwähnen und keinen Ruf auf sie übertragen möchten. Stellen Sie sich beispielsweise vor, Sie verfassen einen Blogpost zum Thema "Kommentar-Spams" und möchten auf eine Website aufmerksam machen, von der aus Ihr Blog in letzter Zeit mit Spam-Kommentaren überzogen wurde. Sie möchten andere vor der Website warnen und fügen daher den jeweiligen Link in Ihren Inhalt ein. Allerdings möchten Sie über den Link sicherlich keinen Ruf von Ihrer Website auf die andere übertragen. In dieser Situation empfiehlt sich die Nutzung von "nofollow".
 
@@ -533,7 +544,7 @@ Nachdem Sie eine für Mobilgeräte optimierte Website erstellt haben, können Si
 
 Falls auf Ihrer Website auf mehreren Seiten viele statische Inhalte wie Blogposts oder Produktzielseiten bereitgestellt werden, könnte es sinnvoll sein, AMP48 (Accelerated Mobile Pages) zu implementieren. Dies ist eine spezielle HTML-Variante, bei der Ihre Website schnell und nutzerfreundlich bleibt und durch verschiedene Plattformen, darunter auch die Google-Suche, weiter beschleunigt werden kann.
 
-## Mobile Websites so konfigurieren, dass Sie richtig indexiert werden können
+### Mobile Websites so konfigurieren, dass Sie richtig indexiert werden können
 
 Unabhängig von der Konfiguration, die Sie für die Einrichtung Ihrer mobilen Website auswählen, sollten Sie die folgenden wichtigen Punkte beachten:
 
@@ -542,7 +553,7 @@ Wenn Sie mit dynamischer Bereitstellung arbeiten oder eine separate mobile Websi
 Wenn Sie Responsive Webdesign nutzen, teilen Sie dem Browser mithilfe des Tags meta name="viewport" mit, wie die Inhalte angepasst werden sollen. Bei dynamischer Bereitstellung verwenden Sie den Vary-HTTP-Header, um Ihre Änderungen in Abhängigkeit vom User-Agent zu signalisieren. Falls Sie unterschiedliche URLs verwenden, stellen Sie die Beziehung zwischen zwei URLs mithilfe des Tags <link> und der Elemente rel="canonical" und rel="alternate" dar.
 Achten Sie darauf, dass Ihre Ressourcen gecrawlt werden können. Wenn Seitenressourcen blockiert werden, erhält Google eventuell nur ein unvollständiges Bild von Ihrer Website. Dies geschieht oft, wenn die Datei "robots.txt" den Zugriff auf einige oder alle Seitenressourcen blockiert. Wenn der Googlebot keinen Zugriff auf die Ressourcen einer Seite hat, etwa bei CSS, JavaScript oder Bildern, können wir möglicherweise nicht feststellen, ob die Seite für die Darstellung in einem mobilen Browser optimiert ist. In diesem Fall kann sie mobilen Nutzern bei der Suche eventuell nicht richtig bereitgestellt werden.
 
-## Vermeiden Sie häufige Fehler, durch die mobile Nutzer frustriert werden. 
+### Vermeiden Sie häufige Fehler, durch die mobile Nutzer frustriert werden. 
 
 Dazu gehören unter anderem nicht abspielbare Videos, also etwa Flash-Videos als Hauptinhalt einer Seite.
 Mobile Seiten, die Nutzern eine schlechte Sucherfahrung bieten, fallen in den Suchergebnissen zurück oder werden mit einer Warnung in den mobilen Suchergebnissen angezeigt. Dazu gehören unter anderem ganzseitige Interstitials49 auf mobilen Seiten, die die Nutzererfahrung beeinträchtigen.
@@ -562,7 +573,9 @@ Stellen Sie sicher, dass die auf Ihrer Desktopwebsite verfügbaren strukturierte
 
 ## Ihre Website bekannt machen
 
-Die meisten Links zu Ihrer Website werden nach und nach hinzugefügt, wenn Nutzer Ihre Inhalte bei der Suche oder auf anderen Wegen entdecken und dann auf sie verlinken. Google weiß jedoch auch, dass Sie andere möglichst schnell wissen lassen möchten, wie viel Arbeit Sie in die Inhalte gesteckt haben. Durch effektive Werbung für Ihre neuen Inhalte entdecken Nutzer, die am selben Thema interessiert sind, Ihre neuen Inhalte schneller. Wie bei den meisten Punkten, die in diesem Dokument behandelt werden, gilt auch hier, dass diese Empfehlungen mit Augenmaß umgesetzt werden sollten. Eine zu starke Forcierung könnte den Ruf Ihrer Website schädigen.
+Die meisten Links zu Ihrer Website werden nach und nach hinzugefügt, wenn Nutzer Ihre Inhalte bei der Suche oder auf anderen Wegen entdecken und dann auf sie verlinken. Google weiß jedoch auch, dass Sie andere möglichst schnell wissen lassen möchten, wie viel Arbeit Sie in die Inhalte gesteckt haben. Durch effektive Werbung für Ihre neuen Inhalte entdecken Nutzer, die am selben Thema interessiert sind, Ihre neuen Inhalte schneller. Wie bei den meisten Punkten, die in diesem Dokument behandelt werden, gilt auch hier, dass diese Empfehlungen mit Augenmaß umgesetzt werden sollten. 
+
+### Eine zu starke Forcierung könnte den Ruf Ihrer Website schädigen.
 
 Über einen Blogpost auf Ihrer eigenen Website, in dem Sie Ihre Besucher über neu hinzugefügte Elemente informieren, können Sie neue Inhalte oder Dienste hervorragend in Umlauf bringen. Auch andere Webmaster, die Ihrer Website oder Ihrem RSS-Feed folgen, können die entsprechende Meldung aufgreifen.
 
@@ -582,7 +595,7 @@ Als Inhaber eines lokalen Geschäfts sollten Sie die entsprechenden Informatione
 * Bewerben jedes kleinsten neuen Inhalts, den Sie erstellen – konzentrieren Sie sich besser auf große, interessante Elemente
 * Aufnahme Ihrer Website in Linkaustauschprogramme53, bei denen das Ranking Ihrer Inhalte bei diesen Diensten künstlich nach oben manövriert wird
 
-## Personen erreichen, die der Community im Kontext Ihrer Website angehören
+### Personen erreichen, die der Community im Kontext Ihrer Website angehören
 
 Wahrscheinlich gibt es eine Reihe von Websites, auf denen ähnliche Themenbereiche abgedeckt werden wie auf Ihrer Website. In der Regel ist es von Vorteil, die Kommunikation mit diesen Seiten zu suchen. Beliebte Themen in Ihrer Nische oder Community können dazu beitragen, dass weitere Ideen für Inhalte oder den Aufbau einer guten Community-Ressource aufkommen.
 
@@ -590,9 +603,10 @@ Wahrscheinlich gibt es eine Reihe von Websites, auf denen ähnliche Themenbereic
 
 * Versenden von Verknüpfungsanfragen an alle Websites, die mit Ihrem Themengebiet zusammenhängen
 * Kaufen von Links von anderen Websites mit dem Ziel, einen höheren PageRank zu erzielen
-* Suchleistung und Nutzerverhalten analysieren
 
-## Suchleistung analysieren
+## Suchleistung und Nutzerverhalten analysieren
+
+### Suchleistung analysieren
 
 Große Suchmaschinen, so auch Google, bieten kostenlose Tools für Webmaster, mit denen die Leistung in der jeweiligen Suchmaschine analysiert werden kann. Bei Google ist dieses Tool die Search Console`54`.
 
@@ -618,7 +632,7 @@ Aufgrund der Nutzung der Search Console erhält Ihre Website keine bevorzugte Be
 * Benachrichtigungen zu Verstößen gegen die Qualitätsrichtlinien erhalten und eine Neuüberprüfung der Website anfordern.
 * Auf der Microsoft-Website Bing Webmastertools55 werden ebenfalls kostenlose Tools für Webmaster angeboten.
 
-## Nutzerverhalten auf Ihrer Website analysieren
+### Nutzerverhalten auf Ihrer Website analysieren
 
 Wenn Sie das Crawlen und Indexieren Ihrer Website mithilfe der Google Search Console oder anderer Dienste verbessert haben, möchten Sie wahrscheinlich auch mehr über den Traffic auf Ihrer Website erfahren. Webanalyseprogramme wie Google Analytics sind hierfür eine wertvolle Informationsquelle. 
 
