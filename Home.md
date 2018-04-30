@@ -270,7 +270,7 @@ Wenn Sie den Großteil der Navigation von Seite zu Seite auf Ihrer Website über
 * Obligatorische skript- oder Plug-in-basierte Ereignisbehandlung für die Navigation30
 * Navigationsseite für Nutzer und Sitemap für Suchmaschinen erstellen
 
-Stellen Sie Nutzern eine einfache Navigationsseite für Ihre gesamte Website bereit – oder für die wichtigsten Seiten, falls Sie Hunderte oder Tausende davon haben. 
+## Stellen Sie Nutzern eine einfache Navigationsseite für Ihre gesamte Website bereit – oder für die wichtigsten Seiten, falls Sie Hunderte oder Tausende davon haben. 
 
 Erstellen Sie eine XML-Sitemap-Datei, um sicherzugehen, dass Suchmaschinen die neuen und aktualisierten Seiten auf Ihrer Website erkennen und alle relevanten URLs zusammen mit den Daten der letzten Änderung der Hauptinhalte auflisten.
 
