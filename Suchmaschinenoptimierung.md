@@ -1,4 +1,4 @@
-# Einführung in die Suchmaschinenoptimierung (SEO)
+# Suchmaschinenoptimierung
 
 _Inhalt_
 
