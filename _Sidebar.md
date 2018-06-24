@@ -1,7 +1,7 @@
 ### Web Development
 
-* Techniken
-* Dateiformate
+* [Techniken](https://github.com/danielbieli/HTML5/wiki/web-dev#techniken)
+* [Dateiformate](https://github.com/danielbieli/HTML5/wiki/web-dev#dateiformate)
 
 ### SEO
 
