@@ -1,5 +1,7 @@
-# Techniken & Dateiformate
-¨
+Web Development
+
+## Techniken
+
 Diese Techniken sollten Sie im heutigen Web verwenden
 
 * Stylesheet: CSS3
