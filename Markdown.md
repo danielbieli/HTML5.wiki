@@ -35,6 +35,8 @@ For more details see [GitHub Flavored Markdown](https://guides.github.com/featur
 ```markdown
 <img src="https://raw.githubusercontent.com/PageSpeedPlus/easyengine/master/docs/assets/img/WP-CLI-logo-landscape-black-white.png" align="right">
 # Markdown
+
+[:arrow_backward:](/)
 ```
 
 ## Inhaltsverzeichnis
@@ -78,8 +80,7 @@ For more details see [GitHub Flavored Markdown](https://guides.github.com/featur
   * [Unterpunkt 12](#license)
   * [Unterpunkt 13](#readme-in-another-language)
 
-[:arrow_up:](https://assets-cdn.github.com/images/icons/emoji/unicode/2b06.png)
-
+[:arrow_up:](#inhaltsverzeichnis)
 ```markdown
 ## _Inhaltsverzeichnis_
 
@@ -118,7 +119,8 @@ For more details see [GitHub Flavored Markdown](https://guides.github.com/featur
   * [Unterpunkt 12](#license)
   * [Unterpunkt 13](#readme-in-another-language)
 
-![https://github.com/danielbieli/HTML5/wiki/Markdown#inhaltsverzeichnis](https://assets-cdn.github.com/images/icons/emoji/unicode/2b06.png)
+
+[:arrow_up:](#inhaltsverzeichnis)
 ```
 
 ## Code Highlight
