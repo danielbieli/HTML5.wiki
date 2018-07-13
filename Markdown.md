@@ -4,7 +4,7 @@
 
 [:house: Home](/)
 
-[:arrow_backward: Zurück](/
+[:arrow_backward: Zurück](/)
 
 Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
 
