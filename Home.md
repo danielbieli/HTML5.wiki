@@ -89,7 +89,17 @@ Table of Contents
 
 ```markdown
 ```html
-Code```
-
+Code
+Highlighten beenden mit ```
 ```
 
+### Unterstütze Sprachen
+
+```markdown
+```apacheconf
+```nginxconf
+```html
+```css
+```javascript
+```markdown
+```
