@@ -2,7 +2,7 @@
 
 # Markdown
 
-[:arrow_backward: Zurück](#) [:house: Home](/) [:arrow_forward:](#)
+[:arrow_backward: Zurück](#) [:house: Home](/) [:arrow_forward: Vorwärts](#)
 
 Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
 
@@ -42,7 +42,7 @@ For more details see [GitHub Flavored Markdown](https://guides.github.com/featur
 
 # Markdown
 
-[:arrow_backward: Zurück](#) [:house: Home](/) [:arrow_forward:](#)
+[:arrow_backward: Zurück](#) [:house: Home](/) [:arrow_forward: Vorwärts](#)
 ```
 
 ***
@@ -161,3 +161,5 @@ Highlighten beenden mit ```
 
 
 ***
+
+<center>[:arrow_backward: Zurück](#) [:house: Home](/) [:arrow_forward: Vorwärts](#)<center>
