@@ -79,8 +79,7 @@ For more details see [GitHub Flavored Markdown](https://guides.github.com/featur
   * [Unterpunkt 13](#readme-in-another-language)
 
 ```markdown
-Inhaltsverzeichnis
-===================
+## _Inhaltsverzeichnis_
 
   * [Unterpunkt 1](#unterpunkt-1)
     * [Unterpunkt 1.1](#idea)
