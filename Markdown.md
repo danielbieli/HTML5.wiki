@@ -162,4 +162,4 @@ Highlighten beenden mit ```
 
 ***
 
-<center>[:arrow_backward: Zurück](#) [:house: Home](/) [:arrow_forward: Vorwärts](#)<center>
+<center>[:arrow_backward: Zurück](#) [:house: Home](/) [:arrow_forward: Vorwärts](#)</center>
