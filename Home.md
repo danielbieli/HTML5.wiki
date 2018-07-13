@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/PageSpeedPlus/easyengine/master/docs/assets/img/WP-CLI-logo-landscape-black-white.png" align="right">
+
 Markdown
 ===================
 
@@ -9,8 +11,9 @@ Markdown
 
 ## Inhaltsverzeichnis
 
-Inhaltsverzeichnis
-===================
+
+
+## _Inhaltsverzeichnis_
 
   * [Unterpunkt 1](#unterpunkt-1)
     * [Unterpunkt 1.1](#idea)
