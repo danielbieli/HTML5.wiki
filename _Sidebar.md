@@ -14,7 +14,7 @@
 
 ### Markdown
 
-* [Suchmaschinenoptimierung](https://github.com/danielbieli/HTML5/wiki/seo)
+* [Markdown](https://github.com/danielbieli/HTML5/wiki/Markdown)
 
 
 ### Links
