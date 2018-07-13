@@ -83,8 +83,10 @@ For more details see [GitHub Flavored Markdown](https://guides.github.com/featur
   * [Unterpunkt 12](#license)
   * [Unterpunkt 13](#readme-in-another-language)
 
-[:arrow_up:](#inhaltsverzeichnis)
+[:arrow_up: Zum Inhaltsverzeichnis](#inhaltsverzeichnis)
 ```markdown
+
+
 ## _Inhaltsverzeichnis_
 
   * [Unterpunkt 1](#unterpunkt-1)
@@ -122,9 +124,10 @@ For more details see [GitHub Flavored Markdown](https://guides.github.com/featur
   * [Unterpunkt 12](#license)
   * [Unterpunkt 13](#readme-in-another-language)
 
-
-[:arrow_up:](#inhaltsverzeichnis)
+[:arrow_up: Zum Inhaltsverzeichnis](#inhaltsverzeichnis)
 ```
+
+***
 
 ## Code Highlight
 
@@ -133,6 +136,10 @@ For more details see [GitHub Flavored Markdown](https://guides.github.com/featur
 Code
 Highlighten beenden mit ```
 ```
+
+[:arrow_up: Zum Inhaltsverzeichnis](#inhaltsverzeichnis)
+
+***
 
 ### Unterstütze Sprachen
 
@@ -144,3 +151,8 @@ Highlighten beenden mit ```
 ```javascript
 ```markdown
 ```
+
+[:arrow_up: Zum Inhaltsverzeichnis](#inhaltsverzeichnis)
+
+
+***
