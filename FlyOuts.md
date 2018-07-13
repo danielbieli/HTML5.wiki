@@ -77,7 +77,7 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 </div>
 ```
 
-## 300x 250
+## 300x250
 
 
 ### CSS
@@ -145,7 +145,7 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 </div>
 ```
 
-## 160 x 600
+## 160x600
 
 ### CSS
 
@@ -212,7 +212,7 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 </div>
 ```
 
-## FOOTER-BAR
+## Footer-Bar
 
 ### CSS
 
@@ -291,7 +291,7 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 </div>
 ```
 
-## HEAEDER-BAR
+## Header-Bar
 
 ### CSS
 
@@ -365,8 +365,7 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 </div>
 ```
 
-## PRE-ROLL ###
-
+## Pre-Roll
 
 ### CSS
 
