@@ -52,6 +52,8 @@ For more details see [GitHub Flavored Markdown](https://guides.github.com/featur
 [:arrow_backward: Zurück](#) [:house:](/) [Vorwärts :arrow_forward:](#)
 ```
 
+[:arrow_up: Zum Inhaltsverzeichnis](#inhaltsverzeichnis)
+
 ***
 
 ## Inhaltsverzeichnis
