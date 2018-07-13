@@ -78,7 +78,7 @@ For more details see [GitHub Flavored Markdown](https://guides.github.com/featur
   * [Unterpunkt 12](#license)
   * [Unterpunkt 13](#readme-in-another-language)
 
-![https://github.com/danielbieli/HTML5/wiki/Markdown#inhaltsverzeichnis](https://assets-cdn.github.com/images/icons/emoji/unicode/2b06.png)
+[:arrow_up:](https://assets-cdn.github.com/images/icons/emoji/unicode/2b06.png)
 
 ```markdown
 ## _Inhaltsverzeichnis_
