@@ -33,6 +33,8 @@ For more details see [GitHub Flavored Markdown](https://guides.github.com/featur
   * [Code Highlight](#code-highlight)
     * [Unterstütze Sprachen](#unterstütze-sprachen)
 
+***
+
 ## Titel
 
 ```markdown
@@ -42,9 +44,11 @@ For more details see [GitHub Flavored Markdown](https://guides.github.com/featur
 [:arrow_backward:](/)
 ```
 
+***
+
 ## Inhaltsverzeichnis
 
-
+Das Inhaltsverzeichnis
 
 ## _Inhaltsverzeichnis_
 
