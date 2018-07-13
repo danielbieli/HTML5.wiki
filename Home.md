@@ -88,7 +88,8 @@ Table of Contents
 ## Code Highlight
 
 ```markdown
-```markdown
-```
+```html
+Code```
+
 ```
 
