@@ -5,8 +5,7 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 ### CSS
 
 ```css
-<style>
-		#ad .box {
+#ad .box {
 	position: fixed;
 	overflow: hidden;
 	z-index: -1;
@@ -63,7 +62,6 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 		to {
 			opacity: 1;
 		}
-</style>
 ```
 
 ### HTML
@@ -85,8 +83,7 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 ### CSS
 
 ```css
-<style>
-		#ad .box {
+#ad .box {
 	position: fixed;
 	overflow: hidden;
 	z-index: -1;
@@ -135,7 +132,6 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 		to {
 			opacity: 1;
 		}
-</style>
 ```
 
 ### HTML
@@ -154,7 +150,6 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 ### CSS
 
 ```css
-<style>
 #ad .box {
 	position: fixed;
 	overflow: hidden;
@@ -204,7 +199,6 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 		to {
 			opacity: 1;
 		}
-</style>
 ```
 
 ### HTML
@@ -223,8 +217,7 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 ### CSS
 
 ```css
-<style>
-		#ad .box {
+#ad .box {
 	width: 100%;
 	height: 100px;
 	background: #ddd;
@@ -280,7 +273,6 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 		to {
 			opacity: 1;
 		}
-</style>
 ```
 
 ### HTML
@@ -304,7 +296,6 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 ### CSS
 
 ```css
-<style>
 #ad .box {
 	width: 100%;
 	height: 100px;
@@ -361,7 +352,6 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 		to {
 			opacity: 1;
 		}
-</style>
 ```
 
 ### HTML
@@ -381,7 +371,6 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 ### CSS
 
 ```css
-<style>
 #ad .box {
 	position: fixed;
 	overflow: hidden;
@@ -430,7 +419,6 @@ Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOu
 		to {
 			opacity: 1;
 		}
-</style>
 ```
 
 ### HTML
