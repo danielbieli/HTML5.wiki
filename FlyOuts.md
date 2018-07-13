@@ -1,5 +1,3 @@
-# FlyOuts
-
 Fügt den Code einfach in die `header.php` VOR dem `<body>` ein, damit die FylOuts korrekt funktionieren.
 
 ## LAYER
