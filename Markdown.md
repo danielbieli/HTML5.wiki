@@ -141,6 +141,8 @@ Das Inhaltsverzeichnis
 [:arrow_up: Zum Inhaltsverzeichnis](#inhaltsverzeichnis)
 ```
 
+[:arrow_up: Zum Inhaltsverzeichnis](#inhaltsverzeichnis)
+
 ***
 
 ## Code Highlight
