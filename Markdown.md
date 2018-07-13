@@ -2,7 +2,9 @@
 
 # Markdown
 
-[:arrow_backward: Zurück](/)
+[:house: Home](/)
+
+[:arrow_backward: Zurück](/
 
 Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
 
@@ -39,9 +41,12 @@ For more details see [GitHub Flavored Markdown](https://guides.github.com/featur
 
 ```markdown
 <img src="https://raw.githubusercontent.com/PageSpeedPlus/easyengine/master/docs/assets/img/WP-CLI-logo-landscape-black-white.png" align="right">
+
 # Markdown
 
-[:arrow_backward:](/)
+[:house: Home](/)
+
+[:arrow_backward: Zurück](/)
 ```
 
 ***
