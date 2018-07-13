@@ -3,6 +3,11 @@
 * [Techniken](https://github.com/danielbieli/HTML5/wiki/web-dev#techniken)
 * [Dateiformate](https://github.com/danielbieli/HTML5/wiki/web-dev#dateiformate)
 
+#### Komponenten
+
+* [Preloader](https://github.com/danielbieli/HTML5/wiki/Preloader)
+* [FlyOuts](https://github.com/danielbieli/HTML5/wiki/FlyOuts)
+
 #### NodeJS
 
 * [Critical-Path-CSS](https://github.com/danielbieli/HTML5/wiki/Critical-Path-CSS)
