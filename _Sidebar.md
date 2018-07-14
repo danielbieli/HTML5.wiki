@@ -5,6 +5,7 @@
 
 #### Komponenten
 
+* [HTML-Templates](https://github.com/danielbieli/HTML5/wiki/HTML-Templates)
 * [Preloader](https://github.com/danielbieli/HTML5/wiki/Preloader)
 * [FlyOuts](https://github.com/danielbieli/HTML5/wiki/FlyOuts)
 
