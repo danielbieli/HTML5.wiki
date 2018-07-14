@@ -29,3 +29,24 @@
     </body>
 </html>
 ```
+
+## HTML Iframe Fullscreen
+
+```html
+<!doctype html>
+<html lang="de-CH">
+    <head>
+        <meta charset="utf-8">
+        <title>HTML Iframe Fullscreen</title>
+		<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+		<meta name="description" content="So ist es möglich praktisch jede Webseite unter der eigenen Domain anzubieten." />
+    </head>
+	<frameset rows="100%">
+	  <frame src="http://www.reset.ch/" title="" frameborder="0" noresize="noresize"/>
+	  <noframes>
+		<body>
+		</body>
+	  </noframes>
+	</frameset>
+</html>
+```
