@@ -63,6 +63,14 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 `<meta name="description" content="">`
 * **[Meta Robots](http://blog.wpseo.de/meta-robots-tags-index-noindex-follow-und-nofollow-erklaert/):** Standardmäßig ist die Einstellung INDEX, FOLLOW aktiv. Auch ohne das ein Robots Meta Tag gesetzt ist. Das ist auch gut so
 `<meta name="robots" content="Wert"`
+* **[GEO Meta Tag](http://www.geo-tag.de/informator/de1.html):** Geo-Tags sind HTML-Meta-Tags, die eine Aussage über die geografische Lokation einer Webseite oder der ganzen Site machen. [GEO Meta Tag Validator](http://www.geo-tag.de/validator/de.php)[GEO Meta Tag Generator](http://www.geo-tag.de/generator/de.html)
+
+```html
+<meta name="geo.region" content="CH-SO" />
+<meta name="geo.placename" content="Solothurn" />
+<meta name="geo.position" content="46.81819;8.22751" />
+<meta name="ICBM" content="46.81819, 8.22751" />
+```
 
 ## Keywords
 * **Single:** every page should have a single unique targeted keyword
