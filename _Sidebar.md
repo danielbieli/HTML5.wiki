@@ -17,6 +17,7 @@
 
 * [Suchmaschinenoptimierung](https://github.com/danielbieli/HTML5/wiki/seo)
 * [SEO Checkliste & Referenzen](https://github.com/danielbieli/HTML5/wiki/seo-checkliste-referenzen)
+* [Seitenstruktur Unternehmen](https://github.com/danielbieli/HTML5/wiki/Seitenstruktur-Unternehmen)
 
 ### Markdown
 
