@@ -6,8 +6,6 @@
 #### Komponenten
 
 * [HTML-Templates](https://github.com/danielbieli/HTML5/wiki/HTML-Templates)
-* [Preloader](https://github.com/danielbieli/HTML5/wiki/Preloader)
-* [FlyOuts](https://github.com/danielbieli/HTML5/wiki/FlyOuts)
 
 #### NodeJS
 
@@ -18,11 +16,6 @@
 * [Suchmaschinenoptimierung](https://github.com/danielbieli/HTML5/wiki/seo)
 * [SEO Checkliste & Referenzen](https://github.com/danielbieli/HTML5/wiki/seo-checkliste-referenzen)
 * [Seitenstruktur Unternehmen](https://github.com/danielbieli/HTML5/wiki/Seitenstruktur-Unternehmen)
-
-### Markdown
-
-* [Markdown](https://github.com/danielbieli/HTML5/wiki/Markdown)
-
 
 ### Links
 
